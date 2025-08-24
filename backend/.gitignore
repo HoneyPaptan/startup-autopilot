@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+*.pyo
+*.pyd
+.venv/
+venv/
+.env
+.env.*
+.envrc
+.pytest_cache/
+.coverage*
+htmlcov/
+.mypy_cache/
+
+# FastAPI / Uvicorn
+*.sqlite3
+
+# Logs
+*.log
+
+# Inngest dev server artifacts
+.ingest/
